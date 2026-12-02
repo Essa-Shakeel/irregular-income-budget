@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Takes the last 12 months of income and finds the lowest month, or the 20th percentile",
+    "Pays expenses in priority order from that baseline and marks each row full, partial or unfunded",
+    "Suggests a steady monthly pay from the 12-month average",
+    "Sizes a buffer of two months of the gap between suggested pay and the baseline",
+    "Line chart of monthly income against the baseline"
+  ],
+  "how": "Baseline is the lowest month (or the 20th percentile). Suggested pay is `average x 0.9`. Buffer is `2 x (suggested pay - baseline)`. Each expense is funded from the baseline in list order, with `funded = min(amount, money left)`.",
+  "topics": ["irregular-income", "freelancers", "budgeting", "personal-finance"]
+}
